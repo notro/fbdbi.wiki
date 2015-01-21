@@ -1,3 +1,9 @@
+**2015-01-21**  
+FBTFT is now in Linux staging: https://github.com/notro/fbtft/wiki/Development  
+Because of this, fbdbi development has ceased, and will be incorporated upstream instead.
+
+-------------
+
 This is to be the next generation [FBTFT](https://github.com/notro/fbtft) developed with the intention of getting it included in the kernel.
 Currently in early development. The interfaces haven't settled yet.
 
